@@ -16,6 +16,7 @@ SiteSphere is a starter full-stack web app for managing construction sites. It t
 
 ## Tech stack
 
+
 | Layer | Technology |
 |---|---|
 | Frontend | HTML, CSS, JavaScript (Fetch API for requests) |
