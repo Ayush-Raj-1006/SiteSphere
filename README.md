@@ -60,5 +60,5 @@ Open `http://localhost:5000/api/health`. A successful connection returns `{"stat
 - `GET /api/dashboard`
 
 ## Notes
-- This is an educational starter project. Login/authentication, user roles and production hardening are not implemented.
+- This is an educational starter project. Login/authentication, user roles and production hardening are not implemented..
 - Supabase Row Level Security policies should be designed before using a browser-side Supabase client. This version accesses Supabase through the Express backend.
