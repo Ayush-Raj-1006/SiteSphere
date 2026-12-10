@@ -30,4 +30,8 @@ app.get("/api/health", async (req, res) => {
   res.json({ status: "ok", database: "connected" });
 });
 
-app.listen(PORT, () => console.log(`SiteSphere running at http://localhost:${PORT}`));
+if (process.env.NODE_ENV !== "production" && !process.env.VERCEL) {
+  app.listen(PORT, () => console.log(`SiteSphere running at http://localhost:${PORT}`));
+}
+
+module.exports = app;
