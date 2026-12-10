@@ -1,0 +1,8 @@
+SiteSphere
+Construction Project Management System
+
+Frontend: HTML, CSS, JavaScript
+Backend: Node.js + Express
+Database: Supabase PostgreSQL
+
+Open README.md for setup instructions.

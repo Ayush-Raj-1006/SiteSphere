@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Dashboard | SiteSphere</title><link rel="stylesheet" href="css/style.css"></head>
+<body><div class="layout"><aside class="sidebar"><div><div class="brand">Site<span>Sphere</span></div><div class="brand-sub">CONSTRUCTION MANAGEMENT</div></div><div class="nav-label">Workspace</div><a class="nav-link active" href="dashboard.html"><span>▦</span>Dashboard</a>
+<a class="nav-link " href="projects.html"><span>▤</span>Projects</a>
+<a class="nav-link " href="workers.html"><span>♙</span>Workers</a>
+<a class="nav-link " href="materials.html"><span>▧</span>Materials</a>
+<a class="nav-link " href="expenses.html"><span>₹</span>Expenses</a>
+<a class="nav-link " href="schedule.html"><span>◷</span>Schedule</a></aside>
+<main class="main"><header class="topbar"><div><strong>Dashboard</strong><br><small>Construction project workspace</small></div><div class="user-chip">SS &nbsp; Admin</div></header><section class="content">
+<div class="page-head"><div><h1>Dashboard Overview</h1><p>Here is what is happening across your construction projects.</p></div><a class="btn gold" href="projects.html">+ New Project</a></div>
+<div class="stats">
+<div class="stat"><div class="stat-label">Total Projects</div><div class="stat-value" id="totalProjects">—</div><div class="stat-note">All registered projects</div></div>
+<div class="stat"><div class="stat-label">Ongoing Projects</div><div class="stat-value" id="ongoingProjects">—</div><div class="stat-note">Currently in progress</div></div>
+<div class="stat"><div class="stat-label">Active Workers</div><div class="stat-value" id="totalWorkers">—</div><div class="stat-note">Available workforce</div></div>
+<div class="stat"><div class="stat-label">Total Expenses</div><div class="stat-value" id="totalExpenses">—</div><div class="stat-note">Recorded expenditure</div></div>
+</div>
+<div class="panel"><h2>Project Snapshot</h2><div class="table-wrap"><table><thead><tr><th>Project</th><th>Client</th><th>Location</th><th>Budget</th><th>Status</th></tr></thead><tbody id="dashboardProjects"><tr><td colspan="5" class="empty">Loading projects…</td></tr></tbody></table></div></div>
+<div class="stats"><div class="stat"><div class="stat-label">Completed Projects</div><div class="stat-value" id="completedProjects">—</div></div><div class="stat"><div class="stat-label">Low Stock Materials</div><div class="stat-value" id="lowStock">—</div></div></div>
+</section></main></div>
+<script src="js/app.js"></script></body></html>
